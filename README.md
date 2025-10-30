@@ -13,7 +13,7 @@ Creating apps for the Universe 2025 Badge requires understanding MonaOS structur
 
 ### Immediate Value
 
-- **⚡ Faster Development**: From zero to deployed app in ~2 hours (instead of days)
+- **⚡ Faster Development**: Streamlined workflow from zero to deployed app
 - **📚 Comprehensive Learning**: 8 detailed skills cover setup, hardware, API, and troubleshooting
 - **🤖 AI-Powered Help**: Claude Code integration with context-aware commands and skills
 
@@ -70,7 +70,6 @@ Creating apps for the Universe 2025 Badge requires understanding MonaOS structur
 ✓ USB-C cable (data-capable)
 ✓ Python 3.8+
 ✓ Claude Code installed
-✓ ~30 minutes for first-time setup
 ```
 
 ### Quick Install
@@ -95,9 +94,9 @@ Restart Claude Code to activate the plugin.
 
 ---
 
-## Quick Start: Your First App in 5 Minutes
+## Quick Start: Your First App
 
-### Step 1: Create App Structure (30 seconds)
+### Step 1: Create App Structure
 
 ```bash
 /create-badge-app my_first_app
@@ -111,7 +110,7 @@ Restart Claude Code to activate the plugin.
   └── assets/        (optional resources)
 ```
 
-### Step 2: Test Locally (1 minute)
+### Step 2: Test Locally
 
 ```bash
 mpremote run my_first_app/__init__.py
@@ -119,13 +118,13 @@ mpremote run my_first_app/__init__.py
 
 **Expected Output**: Badge display shows "Hello Badge!" with animation
 
-### Step 3: Customize Your App (2 minutes)
+### Step 3: Customize Your App
 
 - Edit `my_first_app/__init__.py`
 - Add your logic to the `update()` function
 - Test again with: `mpremote run my_first_app/__init__.py`
 
-### Step 4: Deploy to Badge (1.5 minutes)
+### Step 4: Deploy to Badge
 
 ```bash
 /deploy-to-badge my_first_app
@@ -133,7 +132,7 @@ mpremote run my_first_app/__init__.py
 
 Follow the step-by-step USB Mass Storage Mode instructions.
 
-### Step 5: Launch from Badge Menu (30 seconds)
+### Step 5: Launch from Badge Menu
 
 1. Press HOME button on badge
 2. Use UP/DOWN to find your app
@@ -295,7 +294,7 @@ Ask Claude Code to use any skill for detailed help:
 
 ### Hello World (Basic)
 
-**Difficulty**: Beginner | **Time**: 5 minutes
+**Difficulty**: Beginner
 
 Features:
 - Animated colored circle
@@ -308,7 +307,7 @@ mpremote run examples/hello_world/__init__.py
 
 ### Meditation Timer (Advanced)
 
-**Difficulty**: Advanced | **Time**: 30 minutes
+**Difficulty**: Advanced
 
 Features:
 - State machine architecture
@@ -467,8 +466,8 @@ screen.font = PixelFont.load("font.ppf")
 **Q: Do I need to be a programmer?**
 A: No! The quickstart guide teaches basics as you go.
 
-**Q: How long does setup take?**
-A: About 30-45 minutes for your first app.
+**Q: How do I get started?**
+A: Follow the Quick Start guide above to create and deploy your first app.
 
 **Q: Can I use my Pimoroni Tufty 2040?**
 A: No, this is specifically for Universe 2025 Badge (different firmware).
@@ -617,7 +616,7 @@ For detailed help on any topic, use the included skills:
 ## Quick Links
 
 - [Installation](#installation)
-- [Quick Start](#quick-start-your-first-app-in-5-minutes)
+- [Quick Start](#quick-start-your-first-app)
 - [Commands Reference](#slash-commands-reference)
 - [Skills](#8-comprehensive-skills)
 - [Examples](#example-apps)
