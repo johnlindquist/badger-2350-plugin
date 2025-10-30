@@ -1,0 +1,22 @@
+{
+  "name": "badger-2350-dev",
+  "description": "Complete development environment for Universe 2025 (Tufty) Badge with MonaOS app creation, deployment, and API reference",
+  "version": "1.0.0",
+  "author": {
+    "name": "Badge Developer Community"
+  },
+  "keywords": [
+    "badger",
+    "badge",
+    "micropython",
+    "monos",
+    "universe-2025",
+    "tufty",
+    "embedded",
+    "rp2350"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/badger-community/badger-2350-plugin"
+  }
+}

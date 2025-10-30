@@ -1,0 +1,13 @@
+{
+  "name": "badger-marketplace",
+  "owner": {
+    "name": "Badge Developer"
+  },
+  "plugins": [
+    {
+      "name": "badger-2350-dev",
+      "source": "./badger-2350-dev",
+      "description": "Complete Badger 2350 Badge development environment with skills, commands, and examples"
+    }
+  ]
+}
